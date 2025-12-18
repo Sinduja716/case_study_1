@@ -1,1 +1,1 @@
-print("Welcome to lib sys")
+print("Welcome to library system")
